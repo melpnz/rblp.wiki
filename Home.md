@@ -1,6 +1,9 @@
 ![](https://mir-cdn.behance.net/v1/rendition/project_modules/fs/8699c8100158955.5fa6f87a089ac.jpg)
 Welcome to the «Russian Banks Logos Pack»
 
+О проекте на [Behance](https://www.behance.net/gallery/100158955/150-Russian-Banks-Logos-Pack)
+Библиотека для [Figma](https://www.figma.com/community/file/863381574197862284)
+
 * Абсолют Банк
 * Авангард
 * Аверс
