@@ -1,4 +1,4 @@
-![](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ac704c100158955.5f72e22d2f147.jpg)
+![](https://mir-cdn.behance.net/v1/rendition/project_modules/fs/8699c8100158955.5fa6f87a089ac.jpg)
 Welcome to the «Russian Banks Logos Pack»
 
 * Абсолют Банк
