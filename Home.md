@@ -1,4 +1,4 @@
-![](https://mir-cdn.behance.net/v1/rendition/project_modules/fs/8699c8100158955.5fa6f87a089ac.jpg)
+![](https://mir-s3-cdn-cf.behance.net/project_modules/1400/5231a3100158955.5ff44300cbf96.jpg)
 Welcome to the «Russian Banks Logos Pack»
 
 О проекте на [Behance](https://www.behance.net/gallery/100158955/150-Russian-Banks-Logos-Pack)
