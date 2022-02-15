@@ -128,6 +128,7 @@ Welcome to the «Russian Banks Logos Pack»
 *	Объединенный Капитал	[okbank]
 *	Банк Открытие	[open]
 *	ОТП Банк	[otpbank]
+*	Озон 	[ozon]
 *	Озон Кард	[ozoncard]
 *	ПэйПал Ру	[paypal]
 *	Пересвет	[peresvet]
