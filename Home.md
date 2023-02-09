@@ -12,6 +12,7 @@ Welcome to the «Russian Banks Logos Pack»
 1. Агророс [agroros]
 1. Агросоюз [asbank]
 1. Азиатско-Тихоокеанский Банк [atb]
+1. Азия-Инвест Банк [ai-bank]
 1. АзияПэй [asiapay]
 1. АйСиБиСи Банк [icbc]
 1. АК Барс [akbars]
@@ -70,6 +71,7 @@ Welcome to the «Russian Banks Logos Pack»
 1. Дж.П. Морган Банк Интернешнл [jpmorgan]
 1. Джей энд Ти Банк [jtbank]
 1. Дойче Банк [db]
+1. Долинск [dolinsk]
 1. Евразийский банк развития [eabr]
 1. Евроальянс [euroalliance]
 1. Еврофинанс МосНарБанк [evrofinance]
@@ -148,6 +150,7 @@ Welcome to the «Russian Banks Logos Pack»
 1. ОЗОН Банк [ozon]
 1. Озон Кард [ozoncard]
 1. Оней [oney]
+1. Оранжевый [orange]
 1. Открытие [open]
 1. ОТП Банк [otpbank]
 1. ПервоУральскБанк [pervbank]
@@ -238,6 +241,7 @@ Welcome to the «Russian Banks Logos Pack»
 1. Центр-инвест [centrinvest]
 1. ЦентроКредит [ccb]
 1. Чайнасельхозбанк [bchinaru]
+1. ЧБРР [chbrr]
 1. Челидбанк [chelindbank]
 1. Челябинвестбанк [chelinvest]
 1. Эйч-эс-би-си Банк [hsbc]
@@ -256,6 +260,8 @@ Welcome to the «Russian Banks Logos Pack»
 1. ЮСиЭс [ucscards]
 1. Яндекс Банк [yandex]
 1. ЯринтерБанк [yarinterbank]
+
+***
 
 
 _Все используемые логотипы являются собственностью их владельцев и охраняются в соответствии с действующим законодательством Российской Федерации._
