@@ -164,6 +164,7 @@ Welcome to the «Russian Banks Logos Pack»
 1. Приморье [primbank]
 1. Примсоцбанк [pskb]
 1. ПроБанк [probank]
+1. ПростоБанк [prosto]
 1. Промсвязьбанк [psbank]
 1. ПСКБ [pscb]
 1. ПТБ [promtransbank]
